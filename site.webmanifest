@@ -1,6 +1,6 @@
 {
-    "name": "Simple Clock",
-    "short_name": "Clock",
+    "name": "Digital Clock",
+    "short_name": "D-Clock",
     "description": "Free online simple digital clock with real-time display of hours, minutes, and seconds. Features automatic timezone detection, color-coded time segments, and AM/PM indicator. Easy to read and always accurate.",
     "start_url": "/index.html",
     "scope": "/",
